@@ -227,3 +227,7 @@ com.ishanoshada.securityinspector
 
 Created by **Ishan Oshada** ([@ishanoshada](https://github.com/ishanoshada)).  
 Repository hosted at [github.com/ishanoshada/SecurityInspector](https://github.com/ishanoshada/SecurityInspector).
+
+
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/secins)
+
